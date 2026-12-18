@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.DS_Store
+# secrets and local settings
+.env
+.claude/settings.local.json
+# generated or private data: recreate with scripts/make_data.py
+data/
+output/
+# QGIS backups
+*.qgs~
+*.qgz~

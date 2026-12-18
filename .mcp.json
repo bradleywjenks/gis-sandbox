@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qgis": {
+      "command": "bash",
+      "args": ["${CLAUDE_PROJECT_DIR:-.}/scripts/qgis_mcp.sh"]
+    }
+  }
+}
